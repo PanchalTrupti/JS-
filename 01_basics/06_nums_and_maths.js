@@ -39,3 +39,7 @@ const otherNumber = 1000000000;
 const min = 1;
 const max = 6;
 console.log(Math.floor(Math.random() * (max -min + 1) +min))
+//random = 0
+//(max=6 - min=1 + 1) = 6
+//random * 6 = 0 // thats way we get 0 to 5
+//random * 6 + min = 1 // thats way we get 1 to 6
