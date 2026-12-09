@@ -12,7 +12,7 @@ const num = 123.456789;
 // console.log(num.toFixed(2));
 // console.log(num.toFixed(1));
 
-// console.log(num.toPrecision(4));//return the number with specified length
+console.log(num.toPrecision(5));//return the number with specified length
 
 const otherNumber = 1000000000;
 // console.log(otherNumber.toLocaleString());//some time it format in us 
@@ -36,9 +36,9 @@ const otherNumber = 1000000000;
 // console.log(Math.floor(Math.random()*10))
 // cosole.log(Math.floor(Math.random()*10)+1)//returns a random number between 1 and 10
 
-const min = 1;
-const max = 6;
-console.log(Math.floor(Math.random() * (max -min + 1) +min))
+// const min = 1;
+// const max = 6;
+// console.log(Math.floor(Math.random() * (max -min + 1) +min))
 //random = 0
 //(max=6 - min=1 + 1) = 6
 //random * 6 = 0 // thats way we get 0 to 5
