@@ -20,3 +20,22 @@ const otherNumber = 1000000000;
 
 // console.log(otherNumber.toExponential(6))
 
+//---------------maths opeations------------------------
+
+
+// console.log(Math.abs(-4));//returns the absolute value of a number (-4)==>4
+// console.log(Math.abs(5))
+// console.log(Math.round(4.5));//returns the value of a number rounded to the nearest integer
+// console.log(Math.ceil(4.1));//returns the value of a number rounded up to the nearest integer
+// console.log(Math.floor(4.9));//returns the value of a number rounded down to the nearest integer
+// console.log(Math.min(0, 150, 30, 20, -8, -200));//returns the number with the lowest value
+// console.log(Math.max(0, 150, 30, 20, -8, -200));//returns the number with the highest value
+
+
+// console.log(Math.random()*10);//returns a random number between 0 (inclusive), and 1 (exclusive)
+// console.log(Math.floor(Math.random()*10))
+// cosole.log(Math.floor(Math.random()*10)+1)//returns a random number between 1 and 10
+
+const min = 1;
+const max = 6;
+console.log(Math.floor(Math.random() * (max -min + 1) +min))
